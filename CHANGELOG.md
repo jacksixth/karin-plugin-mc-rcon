@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.0](https://github.com/jacksixth/karin-plugin-mc-rcon/compare/v2.3.0...v2.4.0) (2026-12-01)
+
+
+### Features
+
+* 更新命令帮助信息和回复格式，支持 Markdown 格式化\n\n增强了对 QQBot 的支持，优化了命令的使用提示和反馈信息。 ([001b792](https://github.com/jacksixth/karin-plugin-mc-rcon/commit/001b79276d06123d9302a77ba38f841dd8a48ce8))
+
 ## [2.3.0](https://github.com/jacksixth/karin-plugin-mc-rcon/compare/v2.2.0...v2.3.0) (2026-11-11)
 
 
